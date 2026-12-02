@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <Version>2.0</Version>
+	  <Authors>Sleddie</Authors>
+	  <Copyright>Copyright (c) 2026 Sleddie</Copyright>
+	  <PackageReadmeFile>README.md</PackageReadmeFile>
+	  <GenerateDocumentationFile>True</GenerateDocumentationFile>
+	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+	  <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+	  <PackageProjectUrl>https://github.com/Sleddie/EcoSQL.Connect.Item</PackageProjectUrl>
+	  <PackageReleaseNotes># v2.0
+Initial release as a separate package, which extends [EcoSQL.Connect] functionality.</PackageReleaseNotes>
+	  <PackageTags>sql;query;database config</PackageTags>
+	  <PackageId>$(AssemblyName).NET10</PackageId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="EcoSQL.Connect.NET10" Version="2.0.0" />
+		<PackageReference Include="EcoSQL.Request.Item.NET10" Version="2.0.0" />
+	</ItemGroup>
+
+</Project>
