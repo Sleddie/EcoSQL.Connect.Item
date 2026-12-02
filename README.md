@@ -1,6 +1,6 @@
 # EcoSQL.Connect.Item
 
-Extends [EcoSQL.Connect](https://github.com/Sleddie/EcoSQL.Connect) and [EcoSQL.Request.Item](https://github.com/Sleddie/EcoSQL.Request.Item).
+Extends [EcoSQL.Connect](https://github.com/Sleddie/EcoSQL.Connect/tree/net10) and [EcoSQL.Request.Item](https://github.com/Sleddie/EcoSQL.Request.Item/tree/net10).
 
 Provides more DbProviderFactory extension methods to query `ICollection<TItem>`.
 
