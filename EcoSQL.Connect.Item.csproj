@@ -23,4 +23,11 @@ Initial release as a separate package, which extends [EcoSQL.Connect] functional
 		<PackageReference Include="EcoSQL.Request.Item.NET10" Version="2.0.0" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<None Include="README.md">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+	</ItemGroup>
+
 </Project>
