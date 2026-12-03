@@ -13,7 +13,7 @@
 	  <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
 	  <PackageProjectUrl>https://github.com/Sleddie/EcoSQL.Connect.Item</PackageProjectUrl>
 	  <PackageReleaseNotes># v2.0
-Initial release as a separate package, which extends [EcoSQL.Connect] functionality.</PackageReleaseNotes>
+Initial release as a separate package, which extends [EcoSQL.Connect](https://github.com/Sleddie/EcoSQL.Connect) functionality.</PackageReleaseNotes>
 	  <PackageTags>sql;query;database config</PackageTags>
 	  <PackageId>$(AssemblyName).NET10</PackageId>
   </PropertyGroup>
