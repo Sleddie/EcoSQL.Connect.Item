@@ -3,6 +3,7 @@ using System.Data.Common;
 
 namespace EcoSQL.Connect.Item
 {
+    /// <summary>Provides more static and extension methods for querying items collections from a database.</summary>
     public static class SelectItemCollection
     {
         /// <summary>Selects a collection of items from the database.</summary>
