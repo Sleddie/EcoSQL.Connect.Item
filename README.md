@@ -6,13 +6,16 @@ Provides more `DbProviderFactory` extension methods to query `ICollection<TItem>
 
 ---
 ### Target frameworks:
-- .NET Standard 2.1
+- .NET Standard 2.1;
+- .NET Core 3.0;
+- .NET 5.0;
+- .NET 6.0.
 
 ### Dependencies
 | Package | Version |
 |---|---:|
-| [EcoSQL.Connect](https://www.nuget.org/packages/EcoSQL.Connect/2.0.0) | 2.0.0 |
-| [EcoSQL.Request.Item](https://www.nuget.org/packages/EcoSQL.Request.Item/2.0.0) | 2.0.0 |
+| [EcoSQL.Connect](https://www.nuget.org/packages/EcoSQL.Connect/2.0.1) | 2.0.1 |
+| [EcoSQL.Request.Item](https://www.nuget.org/packages/EcoSQL.Request.Item/2.0.1) | 2.0.1 |
 
 ---
 ### License
