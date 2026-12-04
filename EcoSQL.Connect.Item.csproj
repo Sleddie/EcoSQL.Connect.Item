@@ -18,8 +18,8 @@ Added .NET Core 3.0, .NET 5.0 and .NET 6.0 to target frameworks for conditional 
   </PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="EcoSQL.Connect" Version="2.0.0" />
-		<PackageReference Include="EcoSQL.Request.Item" Version="2.0.0" />
+		<PackageReference Include="EcoSQL.Connect" Version="2.0.1" />
+		<PackageReference Include="EcoSQL.Request.Item" Version="2.0.1" />
 	</ItemGroup>
 
 	<ItemGroup>
