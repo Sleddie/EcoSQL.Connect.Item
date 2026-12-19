@@ -1,3 +1,5 @@
+### The project has been changed the name. See [Sleddie/CodaQue.Connect.Collections](https://github.com/Sleddie/CodaQue.Connect.Collections).
+
 # EcoSQL.Connect.Item
 
 Extends [EcoSQL.Connect](https://github.com/Sleddie/EcoSQL.Connect) and [EcoSQL.Request.Item](https://github.com/Sleddie/EcoSQL.Request.Item).
