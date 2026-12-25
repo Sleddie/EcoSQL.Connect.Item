@@ -1,4 +1,6 @@
-### The project has been changed the name. See [Sleddie/CodaQue.Connect.Collections](https://github.com/Sleddie/CodaQue.Connect.Collections).
+> [!WARNING]
+> The project has been renamed to [Sleddie/CodaQue.Connect.Collections](https://github.com/Sleddie/CodaQue.Connect.Collections).
+> This repository will no longer receive updates.
 
 # EcoSQL.Connect.Item
 
